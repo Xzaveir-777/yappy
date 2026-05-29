@@ -1,0 +1,19 @@
+{
+  "name": "yappy-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Yappy（唠唠）· AI 多语种口语陪练 — 英语对练可运行 Demo（回合制）",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@dicebear/collection": "^9.4.2",
+    "@dicebear/core": "^9.4.2",
+    "next": "^14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
